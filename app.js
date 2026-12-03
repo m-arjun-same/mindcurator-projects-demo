@@ -2,11 +2,13 @@
 // native scroll-snap track; the centre card is sharp and full size, neighbours
 // blur, shrink, desaturate and fade by their distance from the centre.
 const SLIDES = [
-  { title: "Café Breizh",        caption: "French bakery · Las Vegas",   tile: "CB", href: "https://cafe-breizh.pages.dev" },
-  { title: "CityPaws Grooming",  caption: "Dog grooming · Houston",      tile: "CP", href: "https://citypaws-grooming.pages.dev" },
-  { title: "Videotheque",        caption: "Video rental store",          tile: "V",  href: "https://videotheque-5da.pages.dev" },
-  { title: "Mayuri Footwear",    caption: "Footwear store",              tile: "M",  href: "https://m-arjun-same.github.io/mayuri-footwears/" },
-  { title: "The Nursery Garden", caption: "Garden centre · Los Angeles", tile: "NG", href: "https://m-arjun-same.github.io/nursery-garden/" },
+  { title: "Whisk & Wren",       caption: "Home baker · Willowfield",       tile: "WW", href: "https://whisk-and-wren.pages.dev/" },
+  { title: "Biscuit & Bramble",  caption: "Dog grooming · Bramblewood",     tile: "BB", href: "https://m-arjun-same.github.io/biscuit-bramble-grooming/" },
+  { title: "Foxglove & Ember",   caption: "Cottage café · Foxglove Hollow", tile: "FE", href: "https://m-arjun-same.github.io/first-light-cottage-redmond/" },
+  { title: "Kapiloka",           caption: "Filter coffee · Vayora",         tile: "K",  href: "https://m-arjun-same.github.io/kapiloka-coffee/" },
+  { title: "Stoneforge",         caption: "Builders & architects · Bengaluru", tile: "S", href: "https://stoneforge-construction.pages.dev/" },
+  { title: "The Velvet Crumb",   caption: "Home baker · Marigold Falls",    tile: "VC", href: "https://m-arjun-same.github.io/velvet-crumb/" },
+  { title: "Photography",        caption: "Photographer portfolio",         tile: "P",  href: "https://photography-template-gamma.vercel.app/" },
 ];
 const N = SLIDES.length;
 const track = document.getElementById("track");
